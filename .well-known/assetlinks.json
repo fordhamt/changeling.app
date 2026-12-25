@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "game.graftborn.app",
+      "sha256_cert_fingerprints": [
+        "A3:90:E0:83:CA:FF:BC:84:86:5D:CD:DD:C4:DE:DE:B3:1F:D7:B9:15:C7:D1:FD:F3:18:0B:8F:F6:E4:1A:6A:3D"
+      ]
+    }
+  }
+]
